@@ -311,7 +311,7 @@ const aayush = {
 <tr>
 <td width="50%" valign="top">
   <h3>
-    <a href="https://github.com/AayushBarik07/Industrial-Monitoring-System-IMS">📁 Industrial-Monitoring-System-IMS</a>
+    📁 <a href="https://github.com/AayushBarik07/Industrial-Monitoring-System-IMS"> Industrial-Monitoring-System-IMS</a>
   </h3>
   <p>ORVEX is a Modern C++17 concurrent industrial telemetry simulator, fault-detection engine, and dual-interface monitoring platform featuring both an FTXUI Terminal Dashboard and a Real-Time Web Control Room (FastAPI + WebSocket + React).</p>
   <p>
@@ -320,7 +320,7 @@ const aayush = {
 </td>
 <td width="50%" valign="top">
   <h3>
-    <a href="https://github.com/AayushBarik07/TracePilot-Autonomous-Browser-Agent">📁 TracePilot-Autonomous-Browser-Agent</a>
+    📁 <a href="https://github.com/AayushBarik07/TracePilot-Autonomous-Browser-Agent">📁 TracePilot-Autonomous-Browser-Agent</a>
   </h3>
   <p>TracePilot is an autonomous web debugging agent that investigates bug reports, reproduces issues in a headless browser, and generates automated Playwright regression tests.</p>
   <p>
@@ -331,7 +331,7 @@ const aayush = {
 <tr>
 <td width="50%" valign="top">
   <h3>
-    <a href="https://github.com/AayushBarik07/aws-vpc-ec2-peering">📁 aws-vpc-ec2-peering</a>
+    📁 <a href="https://github.com/AayushBarik07/aws-vpc-ec2-peering">📁 aws-vpc-ec2-peering</a>
   </h3>
   <p>Hands-on AWS VPC Peering project demonstrating private connectivity, route tables, security groups, and EC2 bastion access.</p>
   <p>
@@ -340,7 +340,7 @@ const aayush = {
 </td>
 <td width="50%" valign="top">
   <h3>
-    <a href="https://github.com/AayushBarik07/Applicant-Tracking-System-ATS---Zaalima">📁 Applicant-Tracking-System-ATS---Zaalima</a>
+    📁 <a href="https://github.com/AayushBarik07/Applicant-Tracking-System-ATS---Zaalima">📁 Applicant-Tracking-System-ATS---Zaalima</a>
   </h3>
   <p>The Zaalima AI-Powered Applicant Tracking System (ATS) is an end-to-end recruitment platform designed to streamline the hiring process.</p>
   <p>
@@ -351,7 +351,7 @@ const aayush = {
 <tr>
 <td width="50%" valign="top">
   <h3>
-    <a href="https://github.com/AayushBarik07/Multi-Tenant-E-Commerce-Platform-SaaS----Zaalima">📁 Multi-Tenant-E-Commerce-Platform-SaaS----Zaalima</a>
+    📁 <a href="https://github.com/AayushBarik07/Multi-Tenant-E-Commerce-Platform-SaaS----Zaalima">📁 Multi-Tenant-E-Commerce-Platform-SaaS----Zaalima</a>
   </h3>
   <p>A comprehensive multi-vendor e-commerce platform designed to allow independent vendors to open stores, manage inventory, and process orders, while providing customers with a seamless, global shopping experience.</p>
   <p>
@@ -360,7 +360,7 @@ const aayush = {
 </td>
 <td width="50%" valign="top">
   <h3>
-    <a href="https://github.com/AayushBarik07/HealthOCR-Scan">📁 HealthOCR-Scan</a>
+    📁 <a href="https://github.com/AayushBarik07/HealthOCR-Scan">📁 HealthOCR-Scan</a>
   </h3>
   <p>This project focuses on extracting structured medical data (patient details, prescriptions, etc.) from unstructured PDF files using OCR (Tesseract, EasyOCR) and custom parsing techniques (RegEx, rule-based parsing). </p>
   <p>
