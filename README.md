@@ -44,7 +44,7 @@
 <tr>
 <td width="55%" valign="top">
 
-I'm a Computer Science graduate specializing in **Cloud Computing**, with hands-on experience in software development, backend engineering, cloud infrastructure, and AI-integrated applications.
+A Full Stack Engineer with hands-on experience in software development, backend engineering, cloud infrastructure, and AI-integrated applications.
 
 I enjoy building practical software solutions, exploring system architecture, and understanding how applications operate across different layers of the technology stack.
 
