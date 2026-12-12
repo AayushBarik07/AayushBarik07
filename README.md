@@ -345,46 +345,6 @@ Projects will be synchronized from your GitHub pinned repositories.
 
 <br/>
 
-<!-- ================= GITHUB ANALYTICS ================= -->
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img width="100%"
-src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AayushBarik07&theme=github_dark"
-alt="GitHub Profile Summary" />
-
-<br/><br/>
-
-<img width="49%"
-src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AayushBarik07&theme=github_dark"
-alt="GitHub Statistics" />
-
-<img width="49%"
-src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=AayushBarik07&theme=github_dark&utcOffset=5.5"
-alt="Productive Time" />
-
-<br/><br/>
-
-<img width="49%"
-src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AayushBarik07&theme=github_dark"
-alt="Languages by Repository" />
-
-<img width="49%"
-src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AayushBarik07&theme=github_dark"
-alt="Languages by Commits" />
-
-<br/><br/>
-
-<img width="75%"
-src="https://streak-stats.demolab.com?user=AayushBarik07&theme=github-dark-blue&hide_border=true&background=0D1117"
-alt="GitHub Contribution Streak" />
-
-</div>
-
-<br/>
-
 <!-- ================= GITHUB ACHIEVEMENTS ================= -->
 
 ## 🏆 GitHub Achievements
