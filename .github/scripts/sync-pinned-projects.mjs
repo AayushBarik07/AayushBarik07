@@ -100,7 +100,7 @@ function generateProjectCards(repositories) {
       ? repo.primaryLanguage.color
       : "#8B949E";
 
-    return `
+        return `
 <td width="50%" valign="top">
   <h3>
     <a href="${url}">📁 ${name}</a>
@@ -108,11 +108,8 @@ function generateProjectCards(repositories) {
   <p>${description}</p>
   <p>
     <img src="https://img.shields.io/badge/${encodeURIComponent(language)}-${color.replace("#", "")}?style=flat-square&logoColor=white" alt="${language}" />
-    &nbsp;
-    ⭐ ${repo.stargazerCount}
   </p>
 </td>`.trim();
-  });
 
   const rows = [];
 
