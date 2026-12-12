@@ -190,33 +190,62 @@ const aayush = {
 
 <div align="center">
 
-<a href="https://github.com/AayushBarik07/REPOSITORY_1">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=AayushBarik07&repo=REPOSITORY_1&theme=tokyonight&hide_border=true" />
+<table>
+<tr>
+<td width="50%" align="center">
+
+<a href="https://github.com/AayushBarik07/Industrial-Monitoring-System-IMS">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=AayushBarik07&repo=Industrial-Monitoring-System-IMS&theme=tokyonight&hide_border=true" />
 </a>
 
-<a href="https://github.com/AayushBarik07/REPOSITORY_2">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=AayushBarik07&repo=REPOSITORY_2&theme=tokyonight&hide_border=true" />
+</td>
+<td width="50%" align="center">
+
+<a href="https://github.com/AayushBarik07/Multi-Tenant-E-Commerce-Platform-SaaS----Zaalima">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=AayushBarik07&repo=Multi-Tenant-E-Commerce-Platform-SaaS----Zaalima&theme=tokyonight&hide_border=true" />
 </a>
 
-<a href="https://github.com/AayushBarik07/REPOSITORY_3">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=AayushBarik07&repo=REPOSITORY_3&theme=tokyonight&hide_border=true" />
+</td>
+</tr>
+
+<tr>
+<td width="50%" align="center">
+
+<a href="https://github.com/AayushBarik07/TracePilot-Autonomous-Browser-Agent">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=AayushBarik07&repo=TracePilot-Autonomous-Browser-Agent&theme=tokyonight&hide_border=true" />
 </a>
 
-<a href="https://github.com/AayushBarik07/REPOSITORY_4">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=AayushBarik07&repo=REPOSITORY_4&theme=tokyonight&hide_border=true" />
+</td>
+<td width="50%" align="center">
+
+<a href="https://github.com/AayushBarik07/aws-vpc-ec2-peering">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=AayushBarik07&repo=aws-vpc-ec2-peering&theme=tokyonight&hide_border=true" />
 </a>
 
-</div>
+</td>
+</tr>
+
+<tr>
+<td colspan="2" align="center">
+
+<a href="https://github.com/AayushBarik07/Applicant-Tracking-System-ATS---Zaalima">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=AayushBarik07&repo=Applicant-Tracking-System-ATS---Zaalima&theme=tokyonight&hide_border=true" />
+</a>
+
+</td>
+</tr>
+</table>
 
 <br/>
 
-<div align="center">
-
 <a href="https://github.com/AayushBarik07?tab=repositories">
-<img src="https://img.shields.io/badge/Explore_All_Repositories-38BDF8?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-38BDF8?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </div>
+
+<!-- ================= END FEATURED PROJECTS ================= -->
+
 
 <!-- ================= CODING PROFILES ================= -->
 
