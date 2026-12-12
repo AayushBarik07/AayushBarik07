@@ -40,98 +40,24 @@
 
 <!-- ================= ABOUT ME ================= -->
 
+
 ## 👨‍💻 About Me
 
-<table>
-<tr>
-<td width="60%" valign="top">
+I'm a Computer Science graduate specializing in **Cloud Computing**, with hands-on experience in software development, backend engineering, cloud infrastructure, and AI-integrated applications.
 
-I'm a Computer Science graduate specializing in **Cloud Computing**, interested in designing and developing scalable, reliable, and efficient software systems.
+I enjoy building practical software solutions, exploring system architecture, and understanding how applications operate across different layers of the technology stack.
 
-My interests span full-stack development, backend engineering, distributed systems, and cloud infrastructure. I enjoy understanding how systems work under the hood and translating technical concepts into practical solutions.
+**Areas I've worked on:**
 
-**A little about my engineering journey:**
+- **Software Engineering:** C++17, Python, JavaScript, TypeScript, OOP and Data Structures.
+- **Full-Stack Development:** React, Node.js, Express, REST APIs and responsive interfaces.
+- **Backend & Systems:** API development, multithreading concepts, network programming, webhooks and database integration.
+- **Cloud & Infrastructure:** AWS, VPC Peering, EC2, Terraform, Docker and CI/CD.
+- **AI & Automation:** OpenAI API integration, AI-powered applications, OCR pipelines and Playwright browser automation.
 
-- Building full-stack applications and backend services.
-- Exploring distributed systems, networking, and system architecture.
-- Working with cloud infrastructure and automation.
-- Strengthening problem-solving skills through Data Structures and Algorithms.
+**Currently interested in:** Backend Engineering, Distributed Systems, System Design and Scalable Cloud Applications.
 
-**Current Focus:** Software Engineering · Backend Development · Cloud Technologies
-
-</td>
-
-<td width="40%" valign="top">
-
-```javascript
-const aayush = {
-  education: "Computer Science",
-  specialization: "Cloud Computing",
-
-  interests: [
-    "Software Engineering",
-    "Backend Development",
-    "Distributed Systems",
-    "Cloud Infrastructure"
-  ],
-
-  languages: [
-    "C++",
-    "Python",
-    "JavaScript"
-  ],
-
-  tools: [
-    "React",
-    "Node.js",
-    "AWS",
-    "Docker",
-    "Terraform"
-  ],
-
-  mindset: "Build. Learn. Improve."
-};
-```
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-<!-- ================= SOCIALS ================= -->
-
-## 🌐 Connect With Me
-
-<div align="center">
-
-<a href="https://linkedin.com/in/aayush-barik-49882b247">
-<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-<a href="mailto:superbsup45@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-<a href="https://x.com/aayush_barik">
-<img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
-</a>
-<a href="https://leetcode.com/u/Aayush_Barik_07/">
-<img src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-</a>
-
-<br/><br/>
-
-<a href="https://www.geeksforgeeks.org/profile/superbp0qh">
-<img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=flat-square&logo=geeksforgeeks&logoColor=white" />
-</a>
-<a href="https://codolio.com/profile/Aayush_Barik_07">
-<img src="https://img.shields.io/badge/Codolio-6C63FF?style=flat-square&logo=codolio&logoColor=white" />
-</a>
-
-</div>
-
-<br/>
-
-<!-- ================= TECH STACK ================= -->
+<!-- ================= Technical skills ================= -->
 
 ## ⚙️ Technical Arsenal
 
@@ -139,29 +65,59 @@ const aayush = {
 
 ### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=cpp,c,python,js,ts,java" alt="Programming Languages" />
+<img src="https://skillicons.dev/icons?i=cpp,c,python,js,ts,java" />
 
-### Frontend Development
+### Frontend Engineering
 
-<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,vite,redux" alt="Frontend Technologies" />
+<img src="https://skillicons.dev/icons?i=html,css,react,vite,tailwind,redux" />
 
-### Backend Development
+### Backend Engineering & APIs
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,graphql" alt="Backend Technologies" />
-
-### Cloud & DevOps
-
-<img src="https://skillicons.dev/icons?i=aws,docker,terraform,linux,git,github,githubactions" alt="Cloud and DevOps" />
-
-### Databases & Development Tools
-
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,postman,vscode,figma" alt="Databases and Tools" />
-
-</div>
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi" />
 
 <br/>
 
+<img src="https://img.shields.io/badge/REST_APIs-02569B?style=for-the-badge&logo=fastapi&logoColor=white" />
+<img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" />
+<img src="https://img.shields.io/badge/Webhooks-6366F1?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Zod-3068B7?style=for-the-badge" />
+
+### Cloud, Infrastructure & DevOps
+
+<img src="https://skillicons.dev/icons?i=aws,docker,terraform,linux,githubactions,git,github" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/AWS_VPC-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white" />
+<img src="https://img.shields.io/badge/EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white" />
+<img src="https://img.shields.io/badge/Docker_Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+<img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
+
+### Databases & Data Processing
+
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white" />
+<img src="https://img.shields.io/badge/OCR-Tesseract-4285F4?style=for-the-badge" />
+<img src="https://img.shields.io/badge/EasyOCR-6366F1?style=for-the-badge" />
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" />
+
+### AI & Automation
+
+<img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
+<img src="https://img.shields.io/badge/Browser_Automation-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" />
+
+### Development Tools
+
+<img src="https://skillicons.dev/icons?i=vscode,postman,figma,git,github" />
+
+</div>
+
 <!-- ================= FUNDAMENTALS ================= -->
+
 
 ## 🧠 Engineering Fundamentals
 
@@ -169,18 +125,24 @@ const aayush = {
 
 <img src="https://img.shields.io/badge/Data_Structures_%26_Algorithms-1E293B?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Object_Oriented_Programming-1E293B?style=for-the-badge" />
+
 <img src="https://img.shields.io/badge/Operating_Systems-1E293B?style=for-the-badge" />
-
-<br/>
-
 <img src="https://img.shields.io/badge/Computer_Networks-1E293B?style=for-the-badge" />
+
 <img src="https://img.shields.io/badge/Multithreading-1E293B?style=for-the-badge" />
-<img src="https://img.shields.io/badge/REST_APIs-1E293B?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Network_Programming-1E293B?style=for-the-badge" />
+
+<img src="https://img.shields.io/badge/REST_API_Development-1E293B?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Database_Management-1E293B?style=for-the-badge" />
+
+<img src="https://img.shields.io/badge/Cloud_Networking-1E293B?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Infrastructure_as_Code-1E293B?style=for-the-badge" />
+
 <img src="https://img.shields.io/badge/System_Design-1E293B?style=for-the-badge" />
+<img src="https://img.shields.io/badge/CI%2FCD-1E293B?style=for-the-badge" />
 
 </div>
 
-<br/>
 
 <!-- ================= FEATURED PROJECTS ================= -->
 
@@ -205,6 +167,66 @@ const aayush = {
 </div>
 
 <br/>
+
+<!-- ================= Experience ================= -->
+
+## 🛠️ Engineering Experience
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### Backend & Systems Engineering
+
+- C++17 and Python development
+- Multithreading concepts
+- Network programming
+- TCP/IP communication
+- REST API development
+- Backend service integration
+
+</td>
+<td width="50%" valign="top">
+
+### Cloud & Infrastructure
+
+- AWS VPC architecture
+- VPC Peering and EC2
+- Public and private subnets
+- Route tables and security groups
+- Bastion Host architecture
+- Terraform provisioning
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### AI & Intelligent Applications
+
+- OpenAI API integration
+- AI-powered chatbot development
+- LLM-assisted browser automation
+- OCR and document extraction
+- Structured data processing
+
+</td>
+<td width="50%" valign="top">
+
+### Application Engineering
+
+- React-based frontend development
+- Node.js and Express backends
+- Multi-tenant application concepts
+- Authentication workflows
+- Database integration
+- Automated testing and CI/CD
+
+</td>
+</tr>
+</table>
+
 
 <!-- ================= CODING PROFILES ================= -->
 
