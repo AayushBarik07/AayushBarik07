@@ -29,9 +29,10 @@
 <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 <br/>
-
+<!-- Visitor Counter -->
+<img src="https://komarev.com/ghpvc/?username=AayushBarik07&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS" />
+&nbsp;
 <img src="https://img.shields.io/github/followers/AayushBarik07?style=for-the-badge&color=blue&label=FOLLOWERS" />
-
 </div>
 
 <br/>
