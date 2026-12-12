@@ -315,8 +315,6 @@ const aayush = {
   <p>ORVEX is a Modern C++17 concurrent industrial telemetry simulator, fault-detection engine, and dual-interface monitoring platform featuring both an FTXUI Terminal Dashboard and a Real-Time Web Control Room (FastAPI + WebSocket + React).</p>
   <p>
     <img src="https://img.shields.io/badge/C%2B%2B-f34b7d?style=flat-square&logoColor=white" alt="C++" />
-    &nbsp;
-    ⭐ 0
   </p>
 </td>
 <td width="50%" valign="top">
@@ -326,8 +324,6 @@ const aayush = {
   <p>TracePilot is an autonomous web debugging agent that investigates bug reports, reproduces issues in a headless browser, and generates automated Playwright regression tests.</p>
   <p>
     <img src="https://img.shields.io/badge/TypeScript-3178c6?style=flat-square&logoColor=white" alt="TypeScript" />
-    &nbsp;
-    ⭐ 0
   </p>
 </td>
 </tr>
@@ -339,8 +335,6 @@ const aayush = {
   <p>Hands-on AWS VPC Peering project demonstrating private connectivity, route tables, security groups, and EC2 bastion access.</p>
   <p>
     <img src="https://img.shields.io/badge/HCL-844FBA?style=flat-square&logoColor=white" alt="HCL" />
-    &nbsp;
-    ⭐ 0
   </p>
 </td>
 <td width="50%" valign="top">
@@ -350,8 +344,6 @@ const aayush = {
   <p>The Zaalima AI-Powered Applicant Tracking System (ATS) is an end-to-end recruitment platform designed to streamline the hiring process.</p>
   <p>
     <img src="https://img.shields.io/badge/JavaScript-f1e05a?style=flat-square&logoColor=white" alt="JavaScript" />
-    &nbsp;
-    ⭐ 0
   </p>
 </td>
 </tr>
@@ -363,8 +355,6 @@ const aayush = {
   <p>A comprehensive multi-vendor e-commerce platform designed to allow independent vendors to open stores, manage inventory, and process orders, while providing customers with a seamless, global shopping experience.</p>
   <p>
     <img src="https://img.shields.io/badge/JavaScript-f1e05a?style=flat-square&logoColor=white" alt="JavaScript" />
-    &nbsp;
-    ⭐ 0
   </p>
 </td>
 <td width="50%" valign="top">
@@ -374,8 +364,6 @@ const aayush = {
   <p>This project focuses on extracting structured medical data (patient details, prescriptions, etc.) from unstructured PDF files using OCR (Tesseract, EasyOCR) and custom parsing techniques (RegEx, rule-based parsing). </p>
   <p>
     <img src="https://img.shields.io/badge/Jupyter%20Notebook-DA5B0B?style=flat-square&logoColor=white" alt="Jupyter Notebook" />
-    &nbsp;
-    ⭐ 0
   </p>
 </td>
 </tr>
