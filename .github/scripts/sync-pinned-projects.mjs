@@ -1,6 +1,7 @@
 
 const GITHUB_USERNAME = "AayushBarik07";
 const README_PATH = "README.md";
+
 const START_MARKER = "<!-- PINNED_PROJECTS:START -->";
 const END_MARKER = "<!-- PINNED_PROJECTS:END -->";
 
@@ -10,7 +11,7 @@ if (!token) {
   throw new Error("PINNED_REPOS_TOKEN environment variable is missing.");
 }
 
-// Fetch the user's pinned repositories through GitHub GraphQL.
+// Fetch pinned repositories using GitHub GraphQL.
 async function fetchPinnedRepositories() {
   const query = `
     query($username: String!) {
@@ -25,7 +26,6 @@ async function fetchPinnedRepositories() {
                 name
                 color
               }
-              stargazerCount
             }
           }
         }
@@ -67,7 +67,7 @@ async function fetchPinnedRepositories() {
   return result.data.user.pinnedItems.nodes;
 }
 
-// Escape text before inserting it into HTML.
+// Escape HTML characters.
 function escapeHTML(value = "") {
   return String(value).replace(/[&<>"']/g, character => ({
     "&": "&amp;",
@@ -78,8 +78,7 @@ function escapeHTML(value = "") {
   })[character]);
 }
 
-// Generate responsive-looking repository cards using
-// GitHub-supported Markdown and HTML.
+// Generate project cards WITHOUT star counts.
 function generateProjectCards(repositories) {
   if (!repositories.length) {
     return "No pinned repositories were found.";
@@ -87,20 +86,24 @@ function generateProjectCards(repositories) {
 
   const cards = repositories.map(repo => {
     const name = escapeHTML(repo.name);
+
     const description = escapeHTML(
       repo.description || "Explore this project on GitHub."
     );
+
     const url = escapeHTML(repo.url);
+
     const language = escapeHTML(
       repo.primaryLanguage?.name || "Not specified"
     );
+
     const color = /^#[0-9A-Fa-f]{6}$/.test(
       repo.primaryLanguage?.color || ""
     )
       ? repo.primaryLanguage.color
       : "#8B949E";
 
-        return `
+    return `
 <td width="50%" valign="top">
   <h3>
     <a href="${url}">📁 ${name}</a>
@@ -111,11 +114,16 @@ function generateProjectCards(repositories) {
   </p>
 </td>`.trim();
 
+  }); // IMPORTANT: Close the map callback.
+
   const rows = [];
 
   for (let i = 0; i < cards.length; i += 2) {
     const secondCard = cards[i + 1] || '<td width="50%"></td>';
-    rows.push(`<tr>\n${cards[i]}\n${secondCard}\n</tr>`);
+
+    rows.push(
+      `<tr>\n${cards[i]}\n${secondCard}\n</tr>`
+    );
   }
 
   return `
@@ -131,7 +139,7 @@ ${rows.join("\n")}
 `.trim();
 }
 
-// Update README between the designated markers.
+// Update README between designated markers.
 async function updateReadme(repositories) {
   const fs = await import("node:fs/promises");
 
