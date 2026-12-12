@@ -119,7 +119,7 @@ const aayush = {
 <a href="https://x.com/aayush_barik">
 <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" />
 </a>
-<a href="mailto:superbsup45@gmail.com">
+<a href="mailto:aayushbarik95@gmail.com">
 <img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 <a href="https://github.com/AayushBarik07">
@@ -127,13 +127,6 @@ const aayush = {
 </a>
 
 <br/><br/>
-
-<a href="https://www.geeksforgeeks.org/profile/superbp0qh">
-<img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=flat-square&logo=geeksforgeeks&logoColor=white" />
-</a>
-<a href="https://codolio.com/profile/Aayush_Barik_07">
-<img src="https://img.shields.io/badge/Codolio-6C63FF?style=flat-square&logo=codolio&logoColor=white" />
-</a>
 
 </div>
 
