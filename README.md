@@ -183,99 +183,40 @@ const aayush = {
 
 <br/>
 
-<!-- ================= PROJECTS ================= -->
 
-## 🚀 Featured Engineering Projects
+<!-- ================= FEATURED PROJECTS ================= -->
 
-<table>
-<tr>
-<td width="50%" valign="top">
+## 📌 Featured Projects
 
-### 🏭 Industrial Monitoring System
+<div align="center">
 
-An equipment monitoring and fault detection application focused on identifying abnormal equipment behaviour.
-
-**Engineering Focus**
-
-- Equipment monitoring
-- Fault detection
-- Data processing
-- System architecture
-
-**Technologies:** Update with your actual project stack.
-
-<a href="https://github.com/AayushBarik07?tab=repositories">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-38BDF8?style=for-the-badge&logo=github&logoColor=white" />
+<a href="https://github.com/AayushBarik07/REPOSITORY_1">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=AayushBarik07&repo=REPOSITORY_1&theme=tokyonight&hide_border=true" />
 </a>
 
-</td>
-
-<td width="50%" valign="top">
-
-### ☁️ AWS Network Architecture
-
-Designed a cloud networking architecture connecting isolated VPCs through VPC Peering.
-
-**Engineering Focus**
-
-- VPC Peering
-- Public & Private Subnets
-- EC2 & Bastion Host
-- Infrastructure as Code
-
-**Technologies:** AWS · Terraform · Networking
-
-<a href="https://github.com/AayushBarik07?tab=repositories">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-38BDF8?style=for-the-badge&logo=github&logoColor=white" />
+<a href="https://github.com/AayushBarik07/REPOSITORY_2">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=AayushBarik07&repo=REPOSITORY_2&theme=tokyonight&hide_border=true" />
 </a>
 
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-### 🤖 WhatsApp AI Agent
-
-An automation project exploring AI-powered WhatsApp interactions through webhook integrations.
-
-**Engineering Focus**
-
-- WhatsApp Business API
-- Webhook Architecture
-- Node.js Backend
-- AI Integration
-
-**Technologies:** Node.js · REST APIs
-
-<a href="https://github.com/AayushBarik07?tab=repositories">
-<img src="https://img.shields.io/badge/VIEW_PROJECT-38BDF8?style=for-the-badge&logo=github&logoColor=white" />
+<a href="https://github.com/AayushBarik07/REPOSITORY_3">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=AayushBarik07&repo=REPOSITORY_3&theme=tokyonight&hide_border=true" />
 </a>
 
-</td>
-
-<td width="50%" valign="top">
-
-### 💡 More Projects
-
-Continuously exploring software engineering concepts and developing practical applications.
-
-**Areas of Interest**
-
-- Backend Engineering
-- Distributed Systems
-- Cloud Computing
-- Scalable Applications
-
-<a href="https://github.com/AayushBarik07?tab=repositories">
-<img src="https://img.shields.io/badge/EXPLORE_ALL-38BDF8?style=for-the-badge&logo=github&logoColor=white" />
+<a href="https://github.com/AayushBarik07/REPOSITORY_4">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=AayushBarik07&repo=REPOSITORY_4&theme=tokyonight&hide_border=true" />
 </a>
 
-</td>
-</tr>
-</table>
+</div>
 
 <br/>
+
+<div align="center">
+
+<a href="https://github.com/AayushBarik07?tab=repositories">
+<img src="https://img.shields.io/badge/Explore_All_Repositories-38BDF8?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
 
 <!-- ================= CODING PROFILES ================= -->
 
