@@ -1,112 +1,100 @@
 
-<!-- ===================================================== -->
-<!--                    HEADER                              -->
-<!-- ===================================================== -->
+<!-- ======================================================= -->
+<!--                 AAYUSH BARIK | PROFILE                   -->
+<!-- ======================================================= -->
+
+<!-- HEADER BANNER -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:1E293B,100:0F172A&height=180&section=header&text=Aayush%20Barik&fontSize=48&fontColor=E2E8F0&fontAlignY=38&desc=Software%20Engineer%20%7C%20Full-Stack%20Developer&descSize=17&descAlignY=58&animation=fadeIn" />
+<img width="100%" height="190"
+src="https://capsule-render.vercel.app/api?type=waving&color=0:080B16,45:172554,100:312E81&height=190&section=header&text=AAYUSH%20BARIK&fontSize=52&fontColor=E2E8F0&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20FULL-STACK%20DEVELOPER&descSize=15&descColor=38BDF8&descAlignY=60&animation=fadeIn" />
 
 <br/>
 
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Engineering+Scalable+Software+Solutions;Building+Full-Stack+Applications;Exploring+Cloud+%26+Distributed+Systems;Turning+Ideas+Into+Working+Software" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Scalable+Software+Systems;Engineering+Full-Stack+Applications;Exploring+Cloud+%26+Distributed+Systems;Turning+Ideas+Into+Practical+Solutions" />
 
 <br/><br/>
 
 <a href="https://linkedin.com/in/aayush-barik-49882b247">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
-&nbsp;
 <a href="mailto:superbsup45@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
-&nbsp;
 <a href="https://leetcode.com/u/Aayush_Barik_07/">
-<img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=flat-square&logo=leetcode&logoColor=black" />
+<img src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
 </a>
-&nbsp;
-<img src="https://komarev.com/ghpvc/?username=AayushBarik07&style=flat-square&color=0EA5E9&label=PROFILE+VIEWS" />
+<a href="https://github.com/AayushBarik07">
+<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=AayushBarik07&style=flat-square&color=6366F1&label=PROFILE+VIEWS" />
 
 </div>
 
 <br/>
 
-<!-- ===================================================== -->
-<!--                    ABOUT                               -->
-<!-- ===================================================== -->
+<!-- ======================================================= -->
+<!--                       ABOUT ME                           -->
+<!-- ======================================================= -->
 
-## About Me
+## 👨‍💻 About Me
 
-I'm a Computer Science graduate specializing in **Cloud Computing**, interested in designing and developing scalable, reliable, and efficient software systems.
-
-My engineering interests span full-stack development, backend architecture, distributed systems, and cloud infrastructure. I enjoy understanding how systems work under the hood and translating technical concepts into practical solutions.
-
-- Building full-stack applications and backend services.
-- Exploring distributed systems, networking, and system architecture.
-- Working with cloud infrastructure, containerization, and automation.
-- Strengthening problem-solving skills through Data Structures and Algorithms.
-
-**Currently focused on:** Software Engineering, Backend Development, and Cloud Technologies.
-
-<br/>
-
-<!-- ===================================================== -->
-<!--                 TECHNICAL EXPERTISE                    -->
-<!-- ===================================================== -->
-
-## Technical Expertise
-
-<table>
+<table border="0">
 <tr>
-<td width="50%" valign="top">
+<td width="58%" valign="top">
 
-### Languages
+```javascript
+const aayush = {
+    education: "Computer Science",
+    
+    specialization: "Cloud Computing",
 
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
+    role: "Software Engineer",
 
-### Frontend Development
+    interests: [
+        "Backend Engineering",
+        "Full-Stack Development",
+        "Distributed Systems",
+        "Cloud Infrastructure"
+    ],
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+    technologies: {
+        languages: ["C++", "Python", "JavaScript"],
+        backend: ["Node.js", "Express", "REST APIs"],
+        frontend: ["React", "HTML", "CSS"],
+        cloud: ["AWS", "Docker", "Terraform"],
+        databases: ["MongoDB", "MySQL"]
+    },
 
-### Backend Development
+    currentlyLearning: [
+        "System Design",
+        "Scalable Architecture",
+        "Advanced C++"
+    ],
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_APIs-005571?style=flat-square)
+    mindset: "Build. Learn. Improve."
+};
+```
 
 </td>
 
-<td width="50%" valign="top">
+<td width="42%" valign="middle" align="center">
 
-### Cloud & DevOps
+<!-- Add your own developer workspace image/GIF here.
+     Upload it to your profile repository under assets/
+     and name it developer-workspace.gif -->
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+<img src="./assets/developer-workspace.gif"
+width="100%"
+alt="Developer workspace animation" />
 
-### Databases
+<br/><br/>
 
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-
-### Engineering Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+<em>Engineering solutions, one commit at a time.</em>
 
 </td>
 </tr>
@@ -114,13 +102,97 @@ My engineering interests span full-stack development, backend architecture, dist
 
 <br/>
 
-<!-- ===================================================== -->
-<!--                 FEATURED PROJECTS                      -->
-<!-- ===================================================== -->
+<!-- ======================================================= -->
+<!--                    CONNECT WITH ME                       -->
+<!-- ======================================================= -->
 
-## Featured Projects
+## 🌐 Connect With Me
 
-A selection of projects focused on practical engineering problems, system design, and application development.
+<div align="center">
+
+<a href="https://linkedin.com/in/aayush-barik-49882b247">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+&nbsp;
+<a href="mailto:superbsup45@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+&nbsp;
+<a href="https://x.com/aayush_barik">
+<img src="https://img.shields.io/badge/X-Follow-000000?style=for-the-badge&logo=x&logoColor=white" />
+</a>
+
+<br/><br/>
+
+<a href="https://www.geeksforgeeks.org/profile/superbp0qh">
+<img src="https://img.shields.io/badge/GeeksforGeeks-Profile-2F8D46?style=flat-square&logo=geeksforgeeks&logoColor=white" />
+</a>
+&nbsp;
+<a href="https://codolio.com/profile/Aayush_Barik_07">
+<img src="https://img.shields.io/badge/Codolio-Profile-6C63FF?style=flat-square&logo=codolio&logoColor=white" />
+</a>
+
+</div>
+
+<br/>
+
+<!-- ======================================================= -->
+<!--                       TECH STACK                         -->
+<!-- ======================================================= -->
+
+## ⚙️ Technical Arsenal
+
+<div align="center">
+
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=cpp,c,python,js,ts,java" />
+
+### Frontend Development
+
+<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,vite,redux" />
+
+### Backend Development
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,graphql" />
+
+### Cloud & DevOps
+
+<img src="https://skillicons.dev/icons?i=aws,docker,terraform,linux,git,github,githubactions" />
+
+### Databases & Tools
+
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgres,postman,vscode,figma" />
+
+</div>
+
+<br/>
+
+<!-- ======================================================= -->
+<!--                    CORE COMPETENCIES                      -->
+<!-- ======================================================= -->
+
+## 🧠 Engineering Fundamentals
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Data_Structures_%26_Algorithms-1E293B?style=for-the-badge&logoColor=white" />
+<img src="https://img.shields.io/badge/Object_Oriented_Programming-1E293B?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Operating_Systems-1E293B?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Computer_Networks-1E293B?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Multithreading-1E293B?style=for-the-badge" />
+<img src="https://img.shields.io/badge/REST_API_Development-1E293B?style=for-the-badge" />
+<img src="https://img.shields.io/badge/System_Design-1E293B?style=for-the-badge" />
+
+</div>
+
+<br/>
+
+<!-- ======================================================= -->
+<!--                   FEATURED PROJECTS                       -->
+<!-- ======================================================= -->
+
+## 🚀 Featured Projects
 
 <table>
 <tr>
@@ -128,76 +200,81 @@ A selection of projects focused on practical engineering problems, system design
 
 ### Industrial Monitoring System
 
-An industrial equipment monitoring and fault detection application designed to monitor equipment parameters and identify abnormal operating conditions.
+An equipment monitoring and fault detection project focused on identifying abnormal equipment behaviour.
 
-**Focus Areas**
+**Engineering Focus**
 - Equipment monitoring
 - Fault detection
-- Backend architecture
-- Data visualization
+- System architecture
+- Data processing
 
-**Stack:** C++ · Python · Full Stack
+**Technologies:** Add the actual project stack.
 
-<!-- Replace with your actual repository URL -->
+<!-- Replace with actual repository URL -->
 <a href="https://github.com/AayushBarik07">
-<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/EXPLORE_PROJECT-38BDF8?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </td>
+
 <td width="50%" valign="top">
 
 ### AWS Network Architecture
 
-Designed a cloud network architecture connecting isolated VPCs through VPC Peering, enabling private communication between cloud resources.
+Designed a cloud networking architecture connecting isolated VPCs through VPC Peering.
 
-**Focus Areas**
+**Engineering Focus**
 - VPC Peering
 - Public & Private Subnets
 - EC2 & Bastion Host
 - Infrastructure as Code
 
-**Stack:** AWS · Terraform · Linux
+**Technologies:** AWS · Terraform
 
+<!-- Replace with actual repository URL -->
 <a href="https://github.com/AayushBarik07">
-<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/EXPLORE_PROJECT-38BDF8?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
 ### WhatsApp AI Agent
 
-An automation project exploring AI-powered WhatsApp interactions through webhooks and backend integration.
+An AI-powered WhatsApp automation project exploring automated conversations and webhook-based integrations.
 
-**Focus Areas**
+**Engineering Focus**
 - WhatsApp Business API
-- Webhook Integration
-- Node.js Backend
-- AI Integration
+- Webhook architecture
+- Backend integration
+- AI integration
 
-**Stack:** Node.js · REST APIs · WhatsApp API
+**Technologies:** Node.js · REST APIs
 
-<a href="https://github.com/AayushBarik07">
-<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white" />
+<!-- Add actual repository URL when ready -->
+<a href="https://github.com/AayushBarik07?tab=repositories">
+<img src="https://img.shields.io/badge/VIEW_REPOSITORIES-38BDF8?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </td>
+
 <td width="50%" valign="top">
 
-### More Projects
+### Explore More
 
-Continuously exploring software engineering concepts and building practical applications.
+Interested in building practical software solutions and exploring engineering challenges.
 
-Interested in:
-- Backend engineering
-- Distributed systems
-- Cloud infrastructure
-- Scalable application design
+**Areas of Interest**
+- Backend Engineering
+- Distributed Systems
+- Cloud Computing
+- Scalable Applications
 
 <a href="https://github.com/AayushBarik07?tab=repositories">
-<img src="https://img.shields.io/badge/Explore_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/ALL_PROJECTS-38BDF8?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </td>
@@ -206,74 +283,105 @@ Interested in:
 
 <br/>
 
-<!-- ===================================================== -->
-<!--                  CODING PROFILES                       -->
-<!-- ===================================================== -->
+<!-- ======================================================= -->
+<!--                    GITHUB ANALYTICS                       -->
+<!-- ======================================================= -->
 
-## Problem Solving & Coding Profiles
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<a href="https://leetcode.com/u/Aayush_Barik_07/">
-<img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
-</a>
-&nbsp;
-<a href="https://www.geeksforgeeks.org/profile/superbp0qh">
-<img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" />
-</a>
-&nbsp;
-<a href="https://codolio.com/profile/Aayush_Barik_07">
-<img src="https://img.shields.io/badge/Codolio-6C63FF?style=for-the-badge&logo=codolio&logoColor=white" />
-</a>
+<!-- Profile Overview -->
+
+<img width="100%"
+src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AayushBarik07&theme=github_dark" />
+
+<br/>
+
+<!-- Stats and productive time -->
+
+<img width="49%"
+src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AayushBarik07&theme=github_dark" />
+
+<img width="49%"
+src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=AayushBarik07&theme=github_dark&utcOffset=5.5" />
+
+<br/>
+
+<!-- Language analytics -->
+
+<img width="49%"
+src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AayushBarik07&theme=github_dark" />
+
+<img width="49%"
+src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AayushBarik07&theme=github_dark" />
+
+<br/><br/>
+
+<!-- Contribution streak -->
+
+<img width="70%"
+src="https://streak-stats.demolab.com?user=AayushBarik07&theme=github-dark-blue&hide_border=true&background=0D1117" />
+
+<br/><br/>
+
+<!-- Activity Graph -->
+
+<img width="100%"
+src="https://github-readme-activity-graph.vercel.app/graph?username=AayushBarik07&bg_color=0D1117&color=38BDF8&line=6366F1&point=FFFFFF&area=true&hide_border=true" />
 
 </div>
 
 <br/>
 
-<!-- ===================================================== -->
-<!--                   GITHUB STATS                         -->
-<!-- ===================================================== -->
+<!-- ======================================================= -->
+<!--                    GITHUB TROPHIES                        -->
+<!-- ======================================================= -->
 
-## GitHub Statistics
+## 🏆 GitHub Achievements
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=AayushBarik07&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-
-<img width="49%" src="https://streak-stats.demolab.com?user=AayushBarik07&theme=tokyonight&hide_border=true" />
-
-<br/><br/>
-
-<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AayushBarik07&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
-
-<br/><br/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=AayushBarik07&theme=tokyo-night&hide_border=true&area=true" />
+<img width="100%"
+src="https://github-profile-trophy.vercel.app/?username=AayushBarik07&theme=discord&no-frame=true&no-bg=true&column=4&margin-w=12&margin-h=12" />
 
 </div>
 
 <br/>
 
-<!-- ===================================================== -->
-<!--                     CONNECT                            -->
-<!-- ===================================================== -->
+<!-- ======================================================= -->
+<!--                    CONTRIBUTION SNAKE                      -->
+<!-- ======================================================= -->
+
+## 🐍 Contribution Activity
 
 <div align="center">
 
-## Let's Connect
+<!-- This image requires a GitHub Actions workflow.
+     See the setup instructions below. -->
 
-Interested in software engineering, building meaningful products, and collaborating on challenging technical problems.
+<img src="https://raw.githubusercontent.com/AayushBarik07/AayushBarik07/output/github-contribution-grid-snake-dark.svg"
+alt="GitHub contribution snake animation" />
 
-<a href="https://linkedin.com/in/aayush-barik-49882b247">
-<img src="https://img.shields.io/badge/Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
+</div>
 
-<a href="mailto:superbsup45@gmail.com">
-<img src="https://img.shields.io/badge/Get_in_Touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
+<br/>
+
+<!-- ======================================================= -->
+<!--                        FOOTER                             -->
+<!-- ======================================================= -->
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1500&color=818CF8&center=true&vCenter=true&width=550&lines=Thanks+for+visiting+my+profile!;Let's+build+something+meaningful.;Keep+learning.+Keep+building." />
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:111827&height=100&section=footer" />
+<em>"Great software is built through curiosity, consistency, and engineering discipline."</em>
+
+<br/><br/>
+
+<img width="100%"
+src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:172554,100:080B16&height=110&section=footer" />
 
 </div>
