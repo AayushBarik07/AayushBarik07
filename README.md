@@ -1,6 +1,6 @@
 
 <!-- ====================================================== -->
-<!--             AAYUSH BARIK | GITHUB PROFILE              -->
+<!--              AAYUSH BARIK | GITHUB PROFILE             -->
 <!-- ====================================================== -->
 
 <!-- ================= HEADER ================= -->
@@ -46,9 +46,9 @@
 <tr>
 <td width="60%" valign="top">
 
-A Full-Stack Engineer interested in designing and developing scalable, reliable, and efficient software systems.
+I'm a Computer Science graduate specializing in **Cloud Computing**, interested in designing and developing scalable, reliable, and efficient software systems.
 
-My interests span full-stack development, backend engineering, distributed systems, and cloud infrastructure. I enjoy understanding how systems work under the hood and turning technical concepts into practical solutions.
+My interests span full-stack development, backend engineering, distributed systems, and cloud infrastructure. I enjoy understanding how systems work under the hood and translating technical concepts into practical solutions.
 
 **A little about my engineering journey:**
 
@@ -69,7 +69,6 @@ const aayush = {
   specialization: "Cloud Computing",
 
   interests: [
-    "Full Stack Engineering",
     "Software Engineering",
     "Backend Development",
     "Distributed Systems",
@@ -81,7 +80,7 @@ const aayush = {
     "Python",
     "JavaScript"
   ],
-  
+
   tools: [
     "React",
     "Node.js",
@@ -183,60 +182,21 @@ const aayush = {
 
 <br/>
 
-
 <!-- ================= FEATURED PROJECTS ================= -->
 
 ## 📌 Featured Projects
 
+<!-- PINNED_PROJECTS:START -->
+
 <div align="center">
+<p>Projects will be synchronized from your GitHub pinned repositories.</p>
+</div>
 
-<table>
-<tr>
-<td width="50%" align="center">
-
-<a href="https://github.com/AayushBarik07/Industrial-Monitoring-System-IMS">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=AayushBarik07&repo=Industrial-Monitoring-System-IMS&theme=tokyonight&hide_border=true" />
-</a>
-
-</td>
-<td width="50%" align="center">
-
-<a href="https://github.com/AayushBarik07/Multi-Tenant-E-Commerce-Platform-SaaS----Zaalima">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=AayushBarik07&repo=Multi-Tenant-E-Commerce-Platform-SaaS----Zaalima&theme=tokyonight&hide_border=true" />
-</a>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" align="center">
-
-<a href="https://github.com/AayushBarik07/TracePilot-Autonomous-Browser-Agent">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=AayushBarik07&repo=TracePilot-Autonomous-Browser-Agent&theme=tokyonight&hide_border=true" />
-</a>
-
-</td>
-<td width="50%" align="center">
-
-<a href="https://github.com/AayushBarik07/aws-vpc-ec2-peering">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=AayushBarik07&repo=aws-vpc-ec2-peering&theme=tokyonight&hide_border=true" />
-</a>
-
-</td>
-</tr>
-
-<tr>
-<td colspan="2" align="center">
-
-<a href="https://github.com/AayushBarik07/Applicant-Tracking-System-ATS---Zaalima">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=AayushBarik07&repo=Applicant-Tracking-System-ATS---Zaalima&theme=tokyonight&hide_border=true" />
-</a>
-
-</td>
-</tr>
-</table>
+<!-- PINNED_PROJECTS:END -->
 
 <br/>
+
+<div align="center">
 
 <a href="https://github.com/AayushBarik07?tab=repositories">
 <img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-38BDF8?style=for-the-badge&logo=github&logoColor=white" />
@@ -244,8 +204,7 @@ const aayush = {
 
 </div>
 
-<!-- ================= END FEATURED PROJECTS ================= -->
-
+<br/>
 
 <!-- ================= CODING PROFILES ================= -->
 
@@ -256,11 +215,9 @@ const aayush = {
 <a href="https://leetcode.com/u/Aayush_Barik_07/">
 <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
 </a>
-&nbsp;
 <a href="https://www.geeksforgeeks.org/profile/superbp0qh">
 <img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" />
 </a>
-&nbsp;
 <a href="https://codolio.com/profile/Aayush_Barik_07">
 <img src="https://img.shields.io/badge/Codolio-6C63FF?style=for-the-badge&logo=codolio&logoColor=white" />
 </a>
@@ -275,27 +232,35 @@ const aayush = {
 
 <div align="center">
 
-<!-- Profile Statistics -->
-
 <img width="100%"
-src="https://gitshine.com/api?username=AayushBarik07&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
+src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AayushBarik07&theme=github_dark"
+alt="GitHub Profile Summary" />
+
+<br/><br/>
+
+<img width="49%"
+src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AayushBarik07&theme=github_dark"
 alt="GitHub Statistics" />
 
-<br/><br/>
-
-<!-- Top Languages -->
-
-<img width="48%"
-src="https://gitshine.com/api/top-langs/?username=AayushBarik07&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
-alt="Top Languages" />
+<img width="49%"
+src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=AayushBarik07&theme=github_dark&utcOffset=5.5"
+alt="Productive Time" />
 
 <br/><br/>
 
-<!-- Contribution Activity -->
+<img width="49%"
+src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AayushBarik07&theme=github_dark"
+alt="Languages by Repository" />
 
-<img width="100%"
-src="https://gitshine.com/graph?username=AayushBarik07&theme=github-dark&bg_color=0D1117&color=38BDF8&line=6366F1&point=FFFFFF&area=true&hide_border=true&days=90"
-alt="GitHub Contribution Activity" />
+<img width="49%"
+src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AayushBarik07&theme=github_dark"
+alt="Languages by Commits" />
+
+<br/><br/>
+
+<img width="70%"
+src="https://streak-stats.demolab.com?user=AayushBarik07&theme=github-dark-blue&hide_border=true&background=0D1117"
+alt="GitHub Contribution Streak" />
 
 </div>
 
@@ -310,6 +275,20 @@ alt="GitHub Contribution Activity" />
 <img width="100%"
 src="https://gitshine.com/trophy?username=AayushBarik07&theme=tokyonight&no-frame=true&no-bg=true&column=4&margin-w=10&margin-h=10"
 alt="GitHub Achievements" />
+
+</div>
+
+<br/>
+
+<!-- ================= CONTRIBUTION SNAKE ================= -->
+
+## 🐍 Contribution Activity
+
+<div align="center">
+
+<img width="100%"
+src="https://raw.githubusercontent.com/AayushBarik07/AayushBarik07/output/github-contribution-grid-snake-dark.svg"
+alt="GitHub Contribution Snake Animation" />
 
 </div>
 
@@ -335,4 +314,4 @@ alt="GitHub Achievements" />
 
 </div>
 
-<!-- =============== END OF PROFILE ================== -->
+<!-- ================= END OF PROFILE ================= -->
