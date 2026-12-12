@@ -27,7 +27,7 @@
 <a href="https://github.com/AayushBarik07">
 <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-
+<img src="https://img.shields.io/badge/CHAI-My%20Energy%20Source-DFA34A?style=for-the-badge&logo=buymeacoffee&logoColor=white" />
 <br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=AayushBarik07&style=flat-square&color=6366F1&label=PROFILE+VIEWS" />
