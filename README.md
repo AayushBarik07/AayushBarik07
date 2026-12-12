@@ -15,6 +15,7 @@
 
 <br/><br/>
 
+<img src="https://img.shields.io/badge/CHAI-My%20Energy%20Source-B7791F?style=for-the-badge&logo=buymeacoffee&logoColor=white" />
 <a href="https://linkedin.com/in/aayush-barik-49882b247">
 <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
@@ -27,10 +28,9 @@
 <a href="https://github.com/AayushBarik07">
 <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
-<img src="https://img.shields.io/badge/CHAI-My%20Energy%20Source-DFA34A?style=for-the-badge&logo=buymeacoffee&logoColor=white" />
-<br/><br/>
+<br/>
 
-<img src="https://img.shields.io/badge/CHAI-My%20Energy%20Source-B7791F?style=for-the-badge&logo=buymeacoffee&logoColor=white" />
+<img src="https://img.shields.io/github/followers/AayushBarik07?style=for-the-badge&color=blue&label=FOLLOWERS" />
 
 </div>
 
