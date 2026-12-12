@@ -46,7 +46,7 @@
 <tr>
 <td width="60%" valign="top">
 
-I'm a Computer Science graduate specializing in **Cloud Computing**, interested in designing and developing scalable, reliable, and efficient software systems.
+A Full-Stack Engineer interested in designing and developing scalable, reliable, and efficient software systems.
 
 My interests span full-stack development, backend engineering, distributed systems, and cloud infrastructure. I enjoy understanding how systems work under the hood and turning technical concepts into practical solutions.
 
@@ -69,6 +69,7 @@ const aayush = {
   specialization: "Cloud Computing",
 
   interests: [
+    "Full Stack Engineering",
     "Software Engineering",
     "Backend Development",
     "Distributed Systems",
@@ -80,7 +81,7 @@ const aayush = {
     "Python",
     "JavaScript"
   ],
-
+  
   tools: [
     "React",
     "Node.js",
@@ -339,20 +340,6 @@ alt="GitHub Contribution Activity" />
 <img width="100%"
 src="https://gitshine.com/trophy?username=AayushBarik07&theme=tokyonight&no-frame=true&no-bg=true&column=4&margin-w=10&margin-h=10"
 alt="GitHub Achievements" />
-
-</div>
-
-<br/>
-
-<!-- ================= CONTRIBUTION SNAKE ================= -->
-
-## 🐍 Contribution Activity
-
-<div align="center">
-
-<img width="100%"
-src="https://raw.githubusercontent.com/AayushBarik07/AayushBarik07/output/github-contribution-grid-snake-dark.svg"
-alt="GitHub Contribution Snake Animation" />
 
 </div>
 
