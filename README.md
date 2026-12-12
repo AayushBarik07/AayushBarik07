@@ -1,7 +1,7 @@
 
-<!-- ===================================================== -->
-<!--              AAYUSH BARIK | PROFILE                    -->
-<!-- ===================================================== -->
+<!-- ====================================================== -->
+<!--              AAYUSH BARIK | GITHUB PROFILE             -->
+<!-- ====================================================== -->
 
 <!-- ================= HEADER ================= -->
 
@@ -11,9 +11,7 @@
 
 <br/>
 
-<a href="https://readme-typing-svg.demolab.com">
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=750&lines=Building+Scalable+Software+Systems;Engineering+Full-Stack+Applications;Exploring+Cloud+%26+Distributed+Systems;Turning+Ideas+Into+Practical+Solutions" alt="Typing Introduction" />
-</a>
 
 <br/><br/>
 
@@ -52,11 +50,11 @@ I enjoy building practical software solutions, exploring system architecture, an
 
 **Areas I've worked on:**
 
-- Software Engineering: C++17, Python, JavaScript, TypeScript, OOP and Data Structures.
-- Full-Stack Development: React, Node.js, Express, REST APIs and responsive interfaces.
-- Backend & Systems: API development, multithreading concepts, network programming, webhooks and database integration.
-- Cloud & Infrastructure: AWS, VPC Peering, EC2, Terraform, Docker and CI/CD.
-- AI & Automation: OpenAI API integration, AI-powered applications, OCR pipelines and Playwright browser automation.
+- **Software Engineering:** C++17, Python, JavaScript, TypeScript, OOP and Data Structures.
+- **Full-Stack Development:** React, Node.js, Express, REST APIs and responsive interfaces.
+- **Backend & Systems:** API development, multithreading concepts, network programming, webhooks and database integration.
+- **Cloud & Infrastructure:** AWS, VPC Peering, EC2, Terraform, Docker and CI/CD.
+- **AI & Automation:** OpenAI API integration, AI-powered applications, OCR pipelines and Playwright browser automation.
 
 **Currently interested in:** Backend Engineering, Distributed Systems, System Design and Scalable Cloud Applications.
 
@@ -315,9 +313,7 @@ const aayush = {
 <!-- PINNED_PROJECTS:START -->
 
 <div align="center">
-
-Projects will be automatically synchronized from your GitHub pinned repositories.
-
+Projects will be synchronized from your GitHub pinned repositories.
 </div>
 
 <!-- PINNED_PROJECTS:END -->
@@ -336,7 +332,7 @@ Projects will be automatically synchronized from your GitHub pinned repositories
 
 <!-- ================= CODING PROFILES ================= -->
 
-## 🧩 Coding Profiles
+## 🧩 Problem Solving & Coding Profiles
 
 <div align="center">
 
@@ -396,15 +392,21 @@ alt="GitHub Contribution Streak" />
 
 <br/>
 
-<!-- ================= ACHIEVEMENTS ================= -->
+<!-- ================= GITHUB ACHIEVEMENTS ================= -->
 
 ## 🏆 GitHub Achievements
 
 <div align="center">
 
-<img width="100%"
-src="https://github-profile-trophy.vercel.app/?username=AayushBarik07&theme=onestar&no-frame=true&no-bg=true&column=4&margin-w=12"
-alt="GitHub Trophies" />
+<img src="https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/main/images/starstruck-default.png" width="90" alt="Starstruck" />
+
+&nbsp;&nbsp;
+
+<img src="https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/main/images/yolo-default.png" width="90" alt="YOLO" />
+
+&nbsp;&nbsp;
+
+<img src="https://raw.githubusercontent.com/Schweinepriester/github-profile-achievements/main/images/pair-extraordinaire-default.png" width="90" alt="Pair Extraordinaire" />
 
 </div>
 
@@ -416,9 +418,21 @@ alt="GitHub Trophies" />
 
 <div align="center">
 
-<img width="100%"
-src="https://raw.githubusercontent.com/AayushBarik07/AayushBarik07/output/github-contribution-grid-snake-dark.svg"
-alt="GitHub Contribution Snake Animation" />
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://raw.githubusercontent.com/AayushBarik07/AayushBarik07/output/github-contribution-grid-snake-dark.svg"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://raw.githubusercontent.com/AayushBarik07/AayushBarik07/output/github-contribution-grid-snake.svg"
+  />
+  <img
+    width="100%"
+    src="https://raw.githubusercontent.com/AayushBarik07/AayushBarik07/output/github-contribution-grid-snake.svg"
+    alt="GitHub Contribution Snake Animation"
+  />
+</picture>
 
 </div>
 
