@@ -114,6 +114,9 @@ const aayush = {
 
 <div align="center">
 
+<a href="https://aayushbarik07.github.io/">
+<img src="https://img.shields.io/badge/PORTFOLIO-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
 <a href="https://linkedin.com/in/aayush-barik-49882b247">
 <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
