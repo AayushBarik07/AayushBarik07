@@ -343,7 +343,7 @@ const aayush = {
 </td>
 <td width="50%" valign="top">
   <h3>
-    <a href="https://github.com/AayushBarik07/Applicant-Tracking-System-ATS---Zaalima">📁 Applicant-Tracking-System-ATS---Zaalima</a>
+    <a href="https://github.com/AayushBarik07/Applicant-Tracking-System-ATS">📁 Applicant-Tracking-System-ATS</a>
   </h3>
   <p>The Zaalima AI-Powered Applicant Tracking System (ATS) is an end-to-end recruitment platform designed to streamline the hiring process.</p>
   <p>
